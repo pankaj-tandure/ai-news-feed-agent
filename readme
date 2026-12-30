@@ -1,43 +1,6 @@
-oracle-snowflake-agent/
+ai-news-feed-agent/
 │
-├── app.py
-│
-├── frontend/
-│   └── streamlit_app.py
-│
-├── backend/
-│   ├── main.py
-│   ├── routes.py
-│   └── schemas.py
-│
-├── agents/
-│   ├── sql_analyzer.py
-│   ├── sql_converter.py
-│   ├── sql_reviewer.py
-│   ├── sql_validator.py
-│   └── orchestrator.py
-│
-├── prompts/
-│   ├── converter_prompt.txt
-│   └── reviewer_prompt.txt
-│
-├── sql_engine/
-│   ├── parser.py
-│   ├── transpiler.py
-│   └── rules.py
-│
-├── database/
-│   ├── models.py
-│   └── repository.py
-│
-├── tests/
-│   ├── test_converter.py
-│   ├── test_functions.py
-│   └── test_semantics.py
-│
-├── config/
-│   └── settings.py
-│
-├── requirements.txt
-├── Dockerfile
+├── news-agent.py
+├── sqlglot-example.py
+|-- seen_articles.json
 └── .env
